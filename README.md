@@ -14,7 +14,7 @@ Please find below a list of my technical projects and code explorations organise
 
 ## 💬 Natural Language Processing (NLP)
 
-- [Post-Training Qwen3-1.7B using SFT and RL for Multi-Domain Performance](https://github.com/Angana1/Multi-Domain-LLM-Post-Training)
+- [Post-Training Qwen3-1.7B using SFT and RL for Multi-Domain Performance](https://drive.google.com/file/d/1axwvgm3k_qq8IOzFHeU19S4Vi0umqQDj/view?usp=sharing)
 - [Joint Event-Relation Extraction using Encoder Decoder Architecture](https://github.com/Angana1/Joint-Event-Extraction-NLP)
 - [Sentiment Prediction and Named Entity Recognition](https://github.com/Angana1/NLP-Sentiment-Prediction)
 
